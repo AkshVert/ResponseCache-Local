@@ -1,11 +1,15 @@
 ResponseCache Local
+
 A dependency-free Python 3.10+ SQLite cache for saved LLM responses. Exact request matching uses canonical JSON and SHA-256, with expiry, replacement and persistent storage. No provider API is called.
+
 Quick start
+
 python -m response_cache put request.json response.json --ttl 3600
 python -m response_cache get request.json
 python -m response_cache purge
 python -m unittest discover -s tests -v
 Optional installation: python -m pip install . then use response-cache instead of python -m response_cache.
+
 Integration
 from response_cache import Cache
 cache = Cache('cache.sqlite3')
